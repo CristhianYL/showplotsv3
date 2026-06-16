@@ -23,18 +23,21 @@ A key feature of this project is the integration of Pyodide, allowing Python-bas
 
 ---
 
+
 ## Features
 
 - Upload and process MATLAB `.mat` files
 - Conversion of `.mat` data into JSON format
 - Support for scalar values, time-series signals and matrix-based signals
 - Timestamp generation based on signal metadata
-- Interactive data visualization through charts
+- Interactive data visualization using **StockChart-based charts**
+- User interface built using **Material Design principles** for clarity and usability
 - Client-side data processing using Pyodide
 - Background execution using Web Workers
 - Modular Angular architecture
 
 ---
+
 
 ## Supported MAT File Structure
 
